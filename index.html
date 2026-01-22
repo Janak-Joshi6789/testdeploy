@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Static Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 30px 0;
+            font-size: 2em;
+        }
+        main {
+            padding: 50px 20px;
+        }
+        img {
+            max-width: 300px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 1em;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Welcome to My Sample Page
+    </header>
+    <main>
+        <h2>About This Page</h2>
+        <p>This is a simple static HTML page you can host on Cloudflare Pages for testing purposes.</p>
+        <img src="https://via.placeholder.com/300" alt="Sample Image">
+        <p>Click the button below to explore more:</p>
+        <button onclick="alert('Hello! This is a static page.')">Click Me</button>
+    </main>
+    <footer>
+        &copy; 2026 Sample Page. All rights reserved.
+    </footer>
+</body>
+</html>
